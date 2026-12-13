@@ -9,5 +9,5 @@ License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 Cite as: FCR500 (2026). FCR Historical Index, 1872–2026.
          lunarodas.com. by Arandkei.
 
-Columns: year, Posicion, FCR_id, Nombre, Pais, puntos, version
+Columns: year, Position, FCR_id, Name, Territory, Points, version
 version = latest edition in which the record changed.
