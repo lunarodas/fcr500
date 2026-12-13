@@ -1,0 +1,27 @@
+{
+  "upload_type": "dataset",
+  "title": "FCR500 — Edition 2026.08",
+  "description": "FCR500 - the top 500 of the FCR Historical Index, 1872–present. Part of FCR (Football Club Ratings), lunarodas.com by Arandkei.",
+  "creators": [
+    {
+      "name": "Arandkei",
+      "affiliation": "lunarodas.com"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": ["football", "soccer", "FCR", "FCR500", "FCR Historical Index", "club ranking", "sports history"],
+  "publication_date": "2026-08-01",
+  "version": "2026.08",
+  "related_identifiers": [
+    {
+      "identifier": "https://lunarodas.com/methodology",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lunarodas/fcr500",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
